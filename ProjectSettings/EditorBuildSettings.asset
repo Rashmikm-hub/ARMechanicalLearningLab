@@ -14,6 +14,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/EngineScene.unity
     guid: 072f6332ca74d234ca2b349051ea1be9
+  - enabled: 1
+    path: Assets/Scenes/BrakingScene.unity
+    guid: b9478aba6d2b395458ea5d48b08b7243
+  - enabled: 1
+    path: Assets/Scenes/FuelScene.unity
+    guid: fbf7005901bb6d044aedfae3a972cbc5
+  - enabled: 1
+    path: Assets/Scenes/TransmissionScene.unity
+    guid: ae9722f996d45064aa378216e0d97a2c
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 18be4261c2c55aa48a6e65e49f2f10c5, type: 2}
     UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 331f7189b40c86d48a4a06854bd27e91, type: 2}
