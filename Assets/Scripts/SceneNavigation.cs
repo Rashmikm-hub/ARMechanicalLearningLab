@@ -23,6 +23,20 @@ public class SceneNavigation : MonoBehaviour
         LoadScene("TransmissionScene");
     }
 
+    public void OpenSuspensionScene()
+    {
+        LoadScene("SuspensionScene");
+    }
+    public void OpenCoolingScene()
+    {
+        LoadScene("CoolingScene");
+    }
+
+    public void OpenSteeringScene()
+    {
+        LoadScene("SteeringScene");
+    }
+
     private void LoadScene(string sceneName)
     {
         Debug.Log("Trying to load scene: " + sceneName);

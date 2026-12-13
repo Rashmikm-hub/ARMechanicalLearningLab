@@ -341,15 +341,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.3
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.3
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.3
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
       propertyPath: m_LocalPosition.x
@@ -413,41 +413,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
   m_PrefabInstance: {fileID: 930121670}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &930121672 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2107599173416856232, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
-  m_PrefabInstance: {fileID: 930121670}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &930121673 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -6786964195198721584, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
-  m_PrefabInstance: {fileID: 930121670}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &930121674 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -7233533358342426022, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
-  m_PrefabInstance: {fileID: 930121670}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &930121675 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6490110067313838608, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
-  m_PrefabInstance: {fileID: 930121670}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &930121676 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7417279275017671870, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
-  m_PrefabInstance: {fileID: 930121670}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &930121677 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -5317804584809721918, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
-  m_PrefabInstance: {fileID: 930121670}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &930121678 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -2602025466587322280, guid: 7f8d37dece9325940a3491f30ca34613, type: 3}
-  m_PrefabInstance: {fileID: 930121670}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1085062233
 GameObject:
   m_ObjectHideFlags: 0
@@ -494,21 +459,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TransmissionSystemController
   modelRoot: {fileID: 930121671}
   homeSceneName: HomeScene
-  gearSelectorAssembly: {fileID: 930121673}
-  synchronizerAssembly: {fileID: 930121672}
-  mainGearAssembly: {fileID: 930121678}
-  transmissionHousing: {fileID: 930121676}
-  counterShaftAssembly: {fileID: 930121675}
-  outputShaftAssembly: {fileID: 930121677}
-  gearAssembly: {fileID: 930121674}
-  enableAutoRotation: 1
-  autoRotationSpeed: 12
-  inputSpeed: 60
-  shaftRotationAxis: {x: 0, y: 0, z: 1}
-  startPowerDemoOnPlay: 0
-  selectorMovementAxis: {x: 1, y: 0, z: 0}
-  selectorMovementDistance: 0.03
-  selectorMovementSpeed: 0.3
+  panelHeight: 620
+  titleFontSize: 45
+  bodyFontSize: 36
 --- !u!1 &1595648196
 GameObject:
   m_ObjectHideFlags: 0
